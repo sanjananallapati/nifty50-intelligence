@@ -238,14 +238,14 @@ nifty50-investment-platform/
 │   ├── utils.py             # financial primitives + plotting/seeding helpers
 │   ├── data_loader.py       # ingestion, merging, cleaning, benchmark
 │   ├── feature_engineering.py
-│   ├── eda.py               # Mandatory 1
-│   ├── predictor.py         # Mandatory 2
-│   ├── portfolio.py         # Mandatory 3
-│   ├── risk.py              # Mandatory 4
-│   ├── explainability.py    # Optional A
-│   ├── strategies.py        # Optional B
-│   ├── anomaly_detection.py # Optional C
-│   └── forecasting.py       # Optional D
+│   ├── eda.py              
+│   ├── predictor.py         
+│   ├── portfolio.py         
+│   ├── risk.py              
+│   ├── explainability.py    
+│   ├── strategies.py        
+│   ├── anomaly_detection.py 
+│   └── forecasting.py       
 ├── outputs/            # all generated charts, tables and model files
 ├── main.py             # single entry point
 ├── requirements.txt
