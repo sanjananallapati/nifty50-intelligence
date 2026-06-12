@@ -17,14 +17,14 @@ evidence, and every model is explainable.
 
 | Task | Module | Output folder |
 |------|--------|---------------|
-| **Mandatory 1** — Exploratory Data Analysis | `src/eda.py` | `outputs/eda/` |
-| **Mandatory 2** — Stock Predictor (LSTM + XGBoost) | `src/predictor.py` | `outputs/models/`, `outputs/model_comparison.csv` |
-| **Mandatory 3** — Portfolio Construction (3 profiles) | `src/portfolio.py` | `outputs/portfolios/` |
-| **Mandatory 4** — Risk Assessment | `src/risk.py` | `outputs/risk/` |
-| **Optional A** — Explainable AI (SHAP) | `src/explainability.py` | `outputs/explainability/` |
-| **Optional B** — Personalised Strategies | `src/strategies.py` | `outputs/strategies/` |
-| **Optional C** — Market Anomaly Detection | `src/anomaly_detection.py` | `outputs/anomalies/` |
-| **Optional D** — Forecasting (GARCH / Prophet / Monte-Carlo) | `src/forecasting.py` | `outputs/forecasting/` |
+| Exploratory Data Analysis | `src/eda.py` | `outputs/eda/` |
+| Stock Predictor (LSTM + XGBoost) | `src/predictor.py` | `outputs/models/`, `outputs/model_comparison.csv` |
+| Portfolio Construction (3 profiles) | `src/portfolio.py` | `outputs/portfolios/` |
+| Risk Assessment | `src/risk.py` | `outputs/risk/` |
+| Explainable AI (SHAP) | `src/explainability.py` | `outputs/explainability/` |
+| Personalised Strategies | `src/strategies.py` | `outputs/strategies/` |
+| Market Anomaly Detection | `src/anomaly_detection.py` | `outputs/anomalies/` |
+| *Forecasting (GARCH / Prophet / Monte-Carlo) | `src/forecasting.py` | `outputs/forecasting/` |
 
 Two supporting modules underpin everything:
 
