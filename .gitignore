@@ -1,0 +1,6 @@
+data/raw/
+data/processed/*.csv
+!data/processed/.gitkeep
+__pycache__/
+*.pyc
+.venv/

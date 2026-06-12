@@ -1,0 +1,48 @@
+# =====================================================================
+# NIFTY-50 Investment Intelligence Platform — dependencies
+# Python 3.10+  (developed & tested on 3.12)
+# Install:  pip install -r requirements.txt
+# =====================================================================
+
+# --- core data / numerics ---
+pandas==3.0.2
+numpy==2.4.4
+scipy==1.17.1
+
+# --- plotting ---
+matplotlib==3.10.8
+seaborn==0.13.2
+
+# --- machine learning ---
+scikit-learn==1.8.0
+xgboost==3.2.0
+
+# --- technical indicators ---
+ta==0.11.0
+
+# --- portfolio optimisation (Task 3) ---
+PyPortfolioOpt==1.6.0
+cvxpy==1.9.1
+
+# --- risk / time-series / forecasting (Task 4 + Optional D) ---
+statsmodels==0.14.6
+arch==8.0.0            # GARCH(1,1) volatility forecasting
+hmmlearn==0.3.3        # HMM market-regime detection (Optional C)
+
+# --- explainability (Optional A) ---
+shap==0.52.0
+
+# --- progress bars ---
+tqdm==4.68.2
+
+# =====================================================================
+# OPTIONAL / HEAVY DEPENDENCIES  (pipeline degrades gracefully if absent)
+# ---------------------------------------------------------------------
+# The LSTM predictor (Task 2 primary model) needs TensorFlow, and the
+# Prophet sector-return forecaster (Optional D) needs prophet. Both are
+# guarded with feature flags — the pipeline runs and produces all other
+# outputs without them. Uncomment to enable the full feature set:
+#
+# tensorflow==2.16.1   # LSTM price model + LSTM permutation importance
+# prophet==1.1.5       # sector-return forecasting (else statsmodels ETS)
+# =====================================================================

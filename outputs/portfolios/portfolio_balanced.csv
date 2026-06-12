@@ -1,0 +1,12 @@
+,weight,sector,rationale
+RELIANCE,0.1,Energy,MaxSharpe pick: contributes to the best risk-adjusted (tangency) portfolio at rf=6%.
+TCS,0.1,IT,MaxSharpe pick: contributes to the best risk-adjusted (tangency) portfolio at rf=6%.
+INFY,0.1,IT,MaxSharpe pick: contributes to the best risk-adjusted (tangency) portfolio at rf=6%.
+ICICIBANK,0.1,Banking,MaxSharpe pick: contributes to the best risk-adjusted (tangency) portfolio at rf=6%.
+CIPLA,0.1,Pharma,MaxSharpe pick: contributes to the best risk-adjusted (tangency) portfolio at rf=6%.
+MARUTI,0.1,Auto,MaxSharpe pick: contributes to the best risk-adjusted (tangency) portfolio at rf=6%.
+HINDUNILVR,0.1,FMCG,MaxSharpe pick: contributes to the best risk-adjusted (tangency) portfolio at rf=6%.
+TATASTEEL,0.1,Metals,MaxSharpe pick: contributes to the best risk-adjusted (tangency) portfolio at rf=6%.
+HINDALCO,0.1,Metals,MaxSharpe pick: contributes to the best risk-adjusted (tangency) portfolio at rf=6%.
+HDFCBANK,0.09469,Banking,MaxSharpe pick: contributes to the best risk-adjusted (tangency) portfolio at rf=6%.
+SUNPHARMA,0.00531,Pharma,MaxSharpe pick: contributes to the best risk-adjusted (tangency) portfolio at rf=6%.

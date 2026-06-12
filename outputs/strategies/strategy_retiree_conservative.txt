@@ -1,0 +1,19 @@
+Strategy: low risk / long horizon -> conservative portfolio
+Expected return 9.0%, volatility 18.3%, Sharpe 0.17
+
+Top-5 picks:
+  - HINDUNILVR (FMCG, w=7.5%): HINDUNILVR is recommended because RSI is neutral (60), MACD shows a bullish crossover, 10-day momentum is positive, and price trades above its 200-day average (long-term uptrend), collectively suggesting upward price movement.
+  - CIPLA (Pharma, w=7.5%): CIPLA warrants caution because RSI is neutral (62), MACD shows a bearish crossover, 10-day momentum is positive, and price trades above its 200-day average (long-term uptrend), collectively suggesting a cautious / wait-and-see stance.
+  - ITC (FMCG, w=7.5%): ITC warrants caution because RSI is neutral (40), MACD shows a bearish crossover, 10-day momentum is negative, and price trades above its 200-day average (long-term uptrend), collectively suggesting a cautious / wait-and-see stance.
+  - SUNPHARMA (Pharma, w=7.5%): SUNPHARMA is recommended because RSI is neutral (59), MACD shows a bullish crossover, 10-day momentum is positive, price trades above its 200-day average (long-term uptrend), and price sits at the upper Bollinger band, collectively suggesting upward price movement.
+
+SIP Rs15,000/mo x 10Y: invested Rs1,800,000 -> expected Rs2,873,645 (band Rs1,145,657–Rs7,697,038)
+
+Risk warnings:
+  ! HINDUNILVR: historical max drawdown -97% (worse than -40%) — has fallen hard before.
+  ! CIPLA: historical max drawdown -97% (worse than -40%) — has fallen hard before.
+  ! ITC: historical max drawdown -94% (worse than -40%) — has fallen hard before.
+  ! SUNPHARMA: historical max drawdown -91% (worse than -40%) — has fallen hard before.
+
+Rebalance quarterly; trigger at >5% drift.
+NOTE: historical-analogue projection, not a guarantee.

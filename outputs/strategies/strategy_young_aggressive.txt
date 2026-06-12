@@ -1,0 +1,21 @@
+Strategy: high risk / long horizon -> aggressive portfolio
+Expected return 7.9%, volatility 20.7%, Sharpe 0.09
+
+Top-5 picks:
+  - MARUTI (Auto, w=17.5%): MARUTI is recommended because RSI is neutral (66), MACD shows a bullish crossover, 10-day momentum is positive, and price trades above its 200-day average (long-term uptrend), collectively suggesting upward price movement.
+  - HDFCBANK (Banking, w=17.5%): HDFCBANK warrants caution because RSI is neutral (50), MACD shows a bearish crossover, 10-day momentum is positive, and price trades above its 200-day average (long-term uptrend), collectively suggesting a cautious / wait-and-see stance.
+  - ICICIBANK (Banking, w=17.5%): ICICIBANK warrants caution because RSI is neutral (48), MACD shows a bearish crossover, 10-day momentum is negative, and price trades above its 200-day average (long-term uptrend), collectively suggesting a cautious / wait-and-see stance.
+  - TCS (IT, w=17.5%): TCS is recommended because RSI is neutral (63), MACD shows a bullish crossover, 10-day momentum is positive, and price trades above its 200-day average (long-term uptrend), collectively suggesting upward price movement.
+  - INFY (IT, w=17.5%): INFY is recommended because RSI indicates overbought conditions, MACD shows a bullish crossover, 10-day momentum is positive, and price trades above its 200-day average (long-term uptrend), collectively suggesting upward price movement.
+
+SIP Rs20,000/mo x 10Y: invested Rs2,400,000 -> expected Rs3,603,551 (band Rs1,299,924–Rs10,939,046)
+
+Risk warnings:
+  ! MARUTI: historical max drawdown -61% (worse than -40%) — has fallen hard before.
+  ! HDFCBANK: historical max drawdown -84% (worse than -40%) — has fallen hard before.
+  ! ICICIBANK: historical max drawdown -90% (worse than -40%) — has fallen hard before.
+  ! TCS: historical max drawdown -82% (worse than -40%) — has fallen hard before.
+  ! INFY: historical max drawdown -97% (worse than -40%) — has fallen hard before.
+
+Rebalance quarterly; trigger at >5% drift.
+NOTE: historical-analogue projection, not a guarantee.
